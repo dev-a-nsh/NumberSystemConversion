@@ -1,0 +1,93 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f7f7f7;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 430px;
+  margin: 50px auto;
+  background: white;
+  padding: 32px 30px 22px 30px;
+  border-radius: 15px;
+  box-shadow: 0 6px 24px rgba(0,0,0,0.09);
+}
+
+h1 {
+  text-align: center;
+  letter-spacing: 2px;
+  font-size: 2.1em;
+  font-weight: bold;
+}
+
+.selectors {
+  display: flex;
+  justify-content: space-between;
+  margin: 30px 0 20px 0;
+}
+
+.select-group {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.select-group label {
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+select {
+  padding: 7px 16px;
+  font-size: 15px;
+  border-radius: 6px;
+  border: 1px solid #b2b3b9;
+  background: #fafcff;
+  min-width: 128px;
+}
+
+.input-convert {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+#inputNumber {
+  flex: 1;
+  padding: 9px 14px;
+  font-size: 15px;
+  border-radius: 6px;
+  border: 1px solid #b2b3b9;
+}
+
+#convertBtn {
+  padding: 10px 22px;
+  font-size: 15px;
+  border-radius: 6px;
+  border: none;
+  background: #6c63ff;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.18s;
+}
+
+#convertBtn:hover {
+  background: #483ea8;
+}
+
+#result {
+  text-align: center;
+  font-size: 1.16em;
+  margin-top: 6px;
+  padding: 10px 0 0 0;
+  min-height: 33px;
+  color: #30336b;
+  word-break: break-all;
+}
+
+@media (max-width: 550px) {
+  .container { padding: 10vw 3vw 20px 3vw; }
+  .selectors { flex-direction: column; gap: 16px; }
+}
